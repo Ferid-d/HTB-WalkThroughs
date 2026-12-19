@@ -7,14 +7,14 @@ Each one explains the *why* behind every step, not just the commands.
 
 <!-- BADGES:START -->
 <p align="center">
-<img src="https://img.shields.io/badge/Machines-50-58a6ff?style=for-the-badge&labelColor=161b22&logo=hackthebox&logoColor=white" alt="Machines: 50">
-<img src="https://img.shields.io/badge/Easy-22-9fef00?style=for-the-badge&labelColor=161b22" alt="Easy: 22">
+<img src="https://img.shields.io/badge/Machines-51-58a6ff?style=for-the-badge&labelColor=161b22&logo=hackthebox&logoColor=white" alt="Machines: 51">
+<img src="https://img.shields.io/badge/Easy-23-9fef00?style=for-the-badge&labelColor=161b22" alt="Easy: 23">
 <img src="https://img.shields.io/badge/Medium-24-ffaf00?style=for-the-badge&labelColor=161b22" alt="Medium: 24">
 <img src="https://img.shields.io/badge/Hard-4-ff3e3e?style=for-the-badge&labelColor=161b22" alt="Hard: 4">
 <img src="https://img.shields.io/badge/Insane-0-a335ee?style=for-the-badge&labelColor=161b22" alt="Insane: 0"><br>
 <img src="https://img.shields.io/badge/Linux-16-f0883e?style=for-the-badge&labelColor=161b22" alt="Linux: 16">
-<img src="https://img.shields.io/badge/Windows-34-58a6ff?style=for-the-badge&labelColor=161b22" alt="Windows: 34">
-<img src="https://img.shields.io/badge/Latest-Intelligence-238636?style=for-the-badge&labelColor=161b22" alt="Latest: Intelligence">
+<img src="https://img.shields.io/badge/Windows-35-58a6ff?style=for-the-badge&labelColor=161b22" alt="Windows: 35">
+<img src="https://img.shields.io/badge/Latest-Darkness-238636?style=for-the-badge&labelColor=161b22" alt="Latest: Darkness">
 </p>
 <!-- BADGES:END -->
 
@@ -29,11 +29,11 @@ Each one explains the *why* behind every step, not just the commands.
 
 | Difficulty | Machines | Share |
 |:--|:-:|:--|
-| 🟢 **Easy** | 22 | `▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱` 44% |
-| 🟠 **Medium** | 24 | `▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱` 48% |
+| 🟢 **Easy** | 23 | `▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱` 45% |
+| 🟠 **Medium** | 24 | `▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱` 47% |
 | 🔴 **Hard** | 4 | `▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` 8% |
 | 🟣 **Insane** | 0 | `▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` 0% |
-| **Total** | **50** | |
+| **Total** | **51** | |
 <!-- STATS:END -->
 
 ## 🆕 Recently solved
@@ -41,11 +41,11 @@ Each one explains the *why* behind every step, not just the commands.
 <!-- RECENT:START -->
 | Machine | Difficulty | OS | Solved |
 |:--|:-:|:-:|:-:|
+| **[Darkness](Darkness/README.md)** | 🟢 Easy | 🪟 Windows | Dec 19, 2026 |
 | **[Intelligence](Intelligence/README.md)** | 🟠 Medium | 🪟 Windows | Nov 14, 2026 |
 | **[Breach](Breach/README.md)** | 🟠 Medium | 🪟 Windows | Nov 10, 2026 |
 | **[Authority](Authority/README.md)** | 🟠 Medium | 🪟 Windows | Nov 9, 2026 |
 | **[Phantom](Phantom/README.md)** | 🟠 Medium | 🪟 Windows | Nov 8, 2026 |
-| **[Sendai](Sendai/README.md)** | 🟠 Medium | 🪟 Windows | Nov 8, 2026 |
 <!-- RECENT:END -->
 
 ## 🗂️ All write-ups
@@ -54,10 +54,11 @@ Each one explains the *why* behind every step, not just the commands.
 
 <!-- MACHINES:START -->
 <details>
-<summary><b>🟢 Easy</b> — 22 machines</summary>
+<summary><b>🟢 Easy</b> — 23 machines</summary>
 
 | Machine | OS | Solved |
 |:--|:-:|:-:|
+| [Darkness](Darkness/README.md) | 🪟 Windows | Dec 19, 2026 |
 | [Precious](Precious/README.md) | 🐧 Linux | Nov 7, 2026 |
 | [EscapeTwo](EscapeTwo/README.md) | 🪟 Windows | Nov 3, 2026 |
 | [Titanic](Titanic/README.md) | 🐧 Linux | Nov 2, 2026 |
